@@ -1,0 +1,200 @@
+
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+/*----HEADER----*/
+.header {
+    background: #0b0b0b;
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding: 0 40px;
+    height: 120px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 15px;
+}
+
+.menu a:hover {
+    color: #ff0000;
+}
+
+
+/*----PELÍCULAS----*/
+.peliculas {
+    display: grid;
+    grid-template-columns: repeat(4, 200px);
+    grid-auto-rows: 300px;
+    gap: 20px;
+    justify-content: center;
+    background: #e5e5e5;
+    padding: 40px;
+}
+
+.item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+.item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 0;
+    border: 2px solid black;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    padding: 15px;
+    
+}
+
+.overlay h3 {
+    color: white;
+    font-size: 14px;
+    text-align: center;
+    word-wrap: break-word;
+    white-space: normal;
+}
+
+.item:hover .overlay {
+    opacity: 1;
+}
+/*----CONTACTO----*/
+.contacto{
+    padding-left: 120px;   /* mueve TODO el bloque */
+}
+
+.contacto-contenedor{
+    display: flex;
+    gap: 100px;
+}
+
+.contacto h2{
+    margin-bottom: 30px;
+}
+
+.formulario {
+    width: 400px;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: none;
+    border-bottom: 1px solid gray;
+    background: transparent;
+}
+
+.formulario button {
+    width: 100%;
+    padding: 12px;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background: #0b5ed7;
+}
+
+.mapa {
+    width: 45%;
+}
+
+.mapa iframe {
+    width:100%;
+    height: 350px;
+    max-width: 500px;
+    border: 0;
+    border-radius: 10px;
+}
+
+
+/*----FOOTER----*/
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+    margin-top: 40px;
+}
+
+.redes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.redes a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+.menu-footer {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.menu-footer a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.menu-footer a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    font-size: 14px;
+}
